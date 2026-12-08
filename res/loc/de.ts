@@ -346,11 +346,6 @@
         <translation>Aktuelle Warnmeldungen</translation>
     </message>
     <message>
-        <location filename="src/ui/main_window.py" line="95"/>
-        <source>Support me on Ko-fi</source>
-        <translation>Unterstütze mich auf Ko-Fi</translation>
-    </message>
-    <message>
         <location filename="src/ui/main_window.py" line="121"/>
         <source>No Updates Available</source>
         <translation>Keine Updates verfügbar</translation>

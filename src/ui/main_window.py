@@ -92,7 +92,7 @@ class MainWindow(ExtendedMainWindow):
 
         self.__ko_fi_button = LinkButton(
             MainWindow.KOFI_URL,
-            self.tr("Support me on Ko-fi"),
+            "",
             IconProvider.get_icon("ko-fi", set_colors=False),
         )
         self.titleBar().addWidget(self.__ko_fi_button)
