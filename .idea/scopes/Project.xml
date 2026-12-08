@@ -1,0 +1,3 @@
+<component name="DependencyValidationManager">
+  <scope name="Project" pattern="file[project-template]:src//*||file[project-template]:tests//*||file[project-template]:scripts//*||file[cutleast-core-lib]:src//*" />
+</component>

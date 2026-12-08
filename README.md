@@ -39,6 +39,7 @@ When using Nuitka as the build backend:
   ```
 - [ ] [scripts/build.py:47](./scripts/build.py#L47)
 - [ ] [pyproject.toml:2-6](./pyproject.toml#L2-7)
+- [ ] [Optional] When using PyCharm: rename [.idea/project-template.iml](./.idea/project-template.iml) to the project name from `pyproject.toml` and replace all occurrences of `project-template` in [.idea/](./.idea/) accordingly
 
 # Licensing
 
