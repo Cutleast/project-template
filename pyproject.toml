@@ -29,7 +29,7 @@ members = [
 ]
 
 [tool.uv.sources]
-cutleast-core-lib = { workspace = true }
+cutleast-core-lib = { workspace = true, editable = true }
 
 [tool.ruff]
 line-length = 89

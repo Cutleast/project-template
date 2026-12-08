@@ -8,23 +8,58 @@ Run this script from the project's root folder to build the standalone executabl
 import logging
 import re
 from pathlib import Path
-from typing import override
+from typing import Any, Optional, override
 
 from cutleast_core_lib.builder.backends.cx_freeze_backend import CxFreezeBackend
 from cutleast_core_lib.builder.build_config import BuildConfig
 from cutleast_core_lib.builder.build_metadata import BuildMetadata
 from cutleast_core_lib.builder.builder import Builder
 
+QT_FOLDER: Path = Path("lib") / "PySide6"
+"""The folder within the dist folder that contains the bundled Qt files."""
+
+QT_PLUGINS_FOLDER: Path = QT_FOLDER / "plugins"
+"""The folder within the dist folder that contains the bundled Qt plugins."""
+
 
 class Backend(CxFreezeBackend):
     """
-    Backend that injects the project version into the app module before building.
+    Backend that injects the project version into the app module and excludes unused Qt
+    modules.
     """
 
     # this injects the version at, e.g. `APP_VERSION: str = "development"`
-    VERSION_PATTERN: re.Pattern[str] = re.compile(
-        r'(?<=APP_VERSION: str = ")[^"]+(?=")'
-    )
+    VERSION_PATTERN: re.Pattern[str] = re.compile(r'(?<=APP_VERSION: str = ")[^"]+(?=")')
+
+    # Remove the modules your project uses from this list
+    EXCLUDED_QT_MODULES: list[str] = [
+        "PySide6.QtWebEngineCore",
+        "PySide6.QtWebEngineQuick",
+        "PySide6.QtWebEngineWidgets",
+        "PySide6.QtQuick",
+        "PySide6.QtQuick3D",
+        "PySide6.QtQuickControls2",
+        "PySide6.QtQuickTest",
+        "PySide6.QtQuickWidgets",
+        "PySide6.QtQml",
+        "PySide6.QtWebView",
+        "PySide6.QtDataVisualization",
+    ]
+    """Qt modules that are not used by the app and excluded from the build."""
+
+    @override
+    def get_additional_build_options(
+        self,
+        main_module: Path,
+        exe_stem: str,
+        icon_path: Optional[Path],
+        metadata: BuildMetadata,
+    ) -> dict[str, Any]:
+        return {
+            # Required by the native title bar of the main window
+            "packages": ["winrt"],
+            "excludes": Backend.EXCLUDED_QT_MODULES,
+        }
 
     @override
     def preprocess_source(self, source_folder: Path, metadata: BuildMetadata) -> None:
@@ -46,6 +81,19 @@ if __name__ == "__main__":
     config = BuildConfig(
         exe_stem="template",  # Enter the name of the executable without ".exe" suffix here
         ext_resources_json=Path("res") / "ext_resources.json",
+        # Remove the files your project needs from this list
+        delete_list=[
+            QT_FOLDER / "Qt6DataVisualization.dll",
+            QT_FOLDER / "Qt6Pdf.dll",
+            QT_FOLDER / "Qt6Qml.dll",
+            QT_FOLDER / "Qt6QmlMeta.dll",
+            QT_FOLDER / "Qt6QmlModels.dll",
+            QT_FOLDER / "Qt6QmlWorkerScript.dll",
+            QT_FOLDER / "Qt6Quick.dll",
+            QT_FOLDER / "Qt6VirtualKeyboard.dll",
+            QT_PLUGINS_FOLDER / "imageformats" / "qpdf.dll",
+            QT_PLUGINS_FOLDER / "platforminputcontexts" / "qtvirtualkeyboardplugin.dll",
+        ],
     )
     backend = Backend()
     builder = Builder(config, backend)
