@@ -7,7 +7,7 @@ license = { file = "LICENSE" }
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "cutleast-core-lib",
+    "cutleast-core-lib[all]",
 ]
 
 [dependency-groups]

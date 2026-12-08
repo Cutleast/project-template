@@ -26,6 +26,129 @@
     </message>
 </context>
 <context>
+    <name>Alert.Severity</name>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/core/alerts/alert.py" line="45"/>
+        <source>Notice</source>
+        <translation>Hinweis</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/core/alerts/alert.py" line="47"/>
+        <source>Warning</source>
+        <translation>Warnung</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/core/alerts/alert.py" line="49"/>
+        <source>Error</source>
+        <translation>Fehler</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/core/alerts/alert.py" line="55"/>
+        <source>The alert could be about some minor issue that should be looked at.</source>
+        <translation>Die Warnmeldung könnte sich auf ein kleineres Problem beziehen, das überprüft werden sollte.</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/core/alerts/alert.py" line="61"/>
+        <source>The alert is some issue that should be looked at.</source>
+        <translation>Die Warnmeldung weist auf ein Problem hin, das untersucht werden sollte.</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/core/alerts/alert.py" line="66"/>
+        <source>The alert is a major issue that should definitely be fixed.</source>
+        <translation>Die Warnmeldung ist ein schwerwiegendes Problem, das unbedingt behoben werden sollte.</translation>
+    </message>
+</context>
+<context>
+    <name>AlertButton</name>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/alerts/button.py" line="40"/>
+        <source>There is currently one alert.</source>
+        <translation>Es gibt derzeit eine Warnmeldung.</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/alerts/button.py" line="42"/>
+        <source>There are currently {num} alerts.</source>
+        <translation>Es gibt derzeit {num} Warnmeldungen.</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/alerts/button.py" line="45"/>
+        <source>1 alert</source>
+        <translation>1 Warnmeldung</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/alerts/button.py" line="47"/>
+        <source>{num} alerts</source>
+        <translation>{num} Warnmeldungen</translation>
+    </message>
+</context>
+<context>
+    <name>AlertDetailsWidget</name>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/alerts/details_widget.py" line="98"/>
+        <source>Dismiss alert</source>
+        <translation>Warnmeldung schließen</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/alerts/details_widget.py" line="110"/>
+        <source>Details (e.g. traceback)</source>
+        <translation>Details (z. B. Traceback)</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/alerts/details_widget.py" line="124"/>
+        <source>Copy details</source>
+        <translation>Details kopieren</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/alerts/details_widget.py" line="137"/>
+        <source>Additional context</source>
+        <translation>Zusätzlicher Kontext</translation>
+    </message>
+</context>
+<context>
+    <name>AlertWidget</name>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/alerts/widget.py" line="145"/>
+        <source>Current alerts</source>
+        <translation>Aktuelle Warnmeldungen</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/alerts/widget.py" line="157"/>
+        <source>Number of alerts</source>
+        <translation>Anzahl der Warnmeldungen</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/alerts/widget.py" line="196"/>
+        <source>Here you can find all notices, warnings and errors that occured in batch or background operations.</source>
+        <translation>Hier findest du alle Hinweise, Warnungen und Fehler, die bei Massen- oder Hintergrundvorgängen aufgetreten sind.</translation>
+    </message>
+</context>
+<context>
+    <name>AlertWidget.Columns</name>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/alerts/widget.py" line="52"/>
+        <source>Timestamp</source>
+        <translation>Zeitstempel</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/alerts/widget.py" line="60"/>
+        <source>Severity</source>
+        <translation>Schweregrad</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/alerts/widget.py" line="74"/>
+        <source>Title</source>
+        <translation>Titel</translation>
+    </message>
+</context>
+<context>
+    <name>AlertsToolBar</name>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/alerts/toolbar.py" line="56"/>
+        <source>Filter options</source>
+        <translation>Filteroptionen</translation>
+    </message>
+</context>
+<context>
     <name>AppSettings</name>
     <message>
         <location filename="core-lib/src/cutleast_core_lib/ui/settings/app_settings.py" line="98"/>
@@ -77,9 +200,14 @@
 <context>
     <name>BaseApp</name>
     <message>
-        <location filename="core-lib/src/cutleast_core_lib/base_app.py" line="128"/>
+        <location filename="core-lib/src/cutleast_core_lib/base_app.py" line="138"/>
         <source>Stylesheet Editor</source>
         <translation>Stylesheet-Editor</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/base_app.py" line="207"/>
+        <source>Failed to check for updates</source>
+        <translation>Suchen nach Updates fehlgeschlagen</translation>
     </message>
 </context>
 <context>
@@ -111,22 +239,22 @@
 <context>
     <name>ContextMenu</name>
     <message>
-        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="109"/>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="110"/>
         <source>Duplicate item</source>
         <translation>Element duplizieren</translation>
     </message>
     <message>
-        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="120"/>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="121"/>
         <source>Cut item</source>
         <translation>Element ausschneiden</translation>
     </message>
     <message>
-        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="127"/>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="128"/>
         <source>Copy item</source>
         <translation>Element kopieren</translation>
     </message>
     <message>
-        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="134"/>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="135"/>
         <source>Paste item</source>
         <translation>Element einfügen</translation>
     </message>
@@ -137,14 +265,6 @@
         <location filename="core-lib/src/cutleast_core_lib/core/downloader.py" line="167"/>
         <source>Downloading &apos;{0}&apos;...</source>
         <translation>&apos;{0}&apos; wird heruntergeladen...</translation>
-    </message>
-</context>
-<context>
-    <name>DragHandle</name>
-    <message>
-        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/flex_container/drag_handle.py" line="55"/>
-        <source>Drag to rearrange</source>
-        <translation>Zum Neuanordnen ziehen</translation>
     </message>
 </context>
 <context>
@@ -221,17 +341,27 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="src/ui/main_window.py" line="90"/>
+        <location filename="src/ui/main_window.py" line="89"/>
+        <source>Current alerts</source>
+        <translation>Aktuelle Warnmeldungen</translation>
+    </message>
+    <message>
+        <location filename="src/ui/main_window.py" line="95"/>
+        <source>Support me on Ko-fi</source>
+        <translation>Unterstütze mich auf Ko-Fi</translation>
+    </message>
+    <message>
+        <location filename="src/ui/main_window.py" line="121"/>
         <source>No Updates Available</source>
         <translation>Keine Updates verfügbar</translation>
     </message>
     <message>
-        <location filename="src/ui/main_window.py" line="91"/>
+        <location filename="src/ui/main_window.py" line="122"/>
         <source>There are no updates available.</source>
         <translation>Es sind keine Updates verfügbar.</translation>
     </message>
     <message>
-        <location filename="src/ui/main_window.py" line="100"/>
+        <location filename="src/ui/main_window.py" line="131"/>
         <source>About Qt</source>
         <translation>Über Qt</translation>
     </message>
@@ -239,59 +369,67 @@
 <context>
     <name>MenuBar</name>
     <message>
-        <location filename="src/ui/menubar.py" line="72"/>
-        <source>Support me on Ko-fi</source>
-        <translation>Unterstütze mich auf Ko-Fi</translation>
-    </message>
-    <message>
-        <location filename="src/ui/menubar.py" line="103"/>
+        <location filename="src/ui/menubar.py" line="83"/>
         <source>File</source>
         <translation>Datei</translation>
     </message>
     <message>
-        <location filename="src/ui/menubar.py" line="106"/>
+        <location filename="src/ui/menubar.py" line="86"/>
         <source>Settings</source>
         <translation>Einstellungen</translation>
     </message>
     <message>
-        <location filename="src/ui/menubar.py" line="113"/>
+        <location filename="src/ui/menubar.py" line="93"/>
         <source>Exit</source>
         <translation>Beenden</translation>
     </message>
     <message>
-        <location filename="src/ui/menubar.py" line="117"/>
+        <location filename="src/ui/menubar.py" line="97"/>
         <source>Help</source>
         <translation>Hilfe</translation>
     </message>
     <message>
-        <location filename="src/ui/menubar.py" line="120"/>
+        <location filename="src/ui/menubar.py" line="100"/>
         <source>Check for updates...</source>
         <translation>Nach Updates suchen...</translation>
     </message>
     <message>
-        <location filename="src/ui/menubar.py" line="129"/>
+        <location filename="src/ui/menubar.py" line="109"/>
         <source>Get support on our Discord server...</source>
         <translation>Support auf unserem Discord Server erhalten...</translation>
     </message>
     <message>
-        <location filename="src/ui/menubar.py" line="136"/>
+        <location filename="src/ui/menubar.py" line="116"/>
         <source>Open mod page on Nexus Mods...</source>
         <translation>Modseite auf Nexus Mods öffnen...</translation>
     </message>
     <message>
-        <location filename="src/ui/menubar.py" line="141"/>
+        <location filename="src/ui/menubar.py" line="121"/>
         <source>View source code on GitHub...</source>
         <translation>Quellcode auf GitHub ansehen...</translation>
     </message>
     <message>
-        <location filename="src/ui/menubar.py" line="150"/>
+        <location filename="src/ui/menubar.py" line="130"/>
         <source>About</source>
         <translation>Über</translation>
     </message>
     <message>
-        <location filename="src/ui/menubar.py" line="155"/>
+        <location filename="src/ui/menubar.py" line="135"/>
         <source>About Qt</source>
         <translation>Über Qt</translation>
+    </message>
+</context>
+<context>
+    <name>PanelGroup</name>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tile_container/panel_group.py" line="99"/>
+        <source>Drag a tab to arrange panels or reorder tabs.</source>
+        <translation>Ziehe einen Tab, um die Panel anzuordnen oder die Reihenfolge der Tabs zu ändern.</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tile_container/panel_group.py" line="132"/>
+        <source>Close tab</source>
+        <translation>Tab schließen</translation>
     </message>
 </context>
 <context>
@@ -542,6 +680,104 @@
     </message>
 </context>
 <context>
+    <name>TextDiffView</name>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/text_diff_view.py" line="57"/>
+        <source>Before</source>
+        <translation>Vorher</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/text_diff_view.py" line="60"/>
+        <source>After</source>
+        <translation>Nachher</translation>
+    </message>
+</context>
+<context>
+    <name>TextEditHistory</name>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/utilities/text_edit_history.py" line="92"/>
+        <source>Edit history</source>
+        <translation>Bearbeitungsverlauf</translation>
+    </message>
+</context>
+<context>
+    <name>TextHistoryDialog</name>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/text_history_dialog.py" line="74"/>
+        <source>Edit history</source>
+        <translation>Bearbeitungsverlauf</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/text_history_dialog.py" line="103"/>
+        <source>Compare with previous revision</source>
+        <translation>Mit vorheriger Revision vergleichen</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/text_history_dialog.py" line="109"/>
+        <source>Restore</source>
+        <translation>Wiederherstellen</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/text_history_dialog.py" line="113"/>
+        <source>Close</source>
+        <translation>Schließen</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/text_history_dialog.py" line="128"/>
+        <source>(current)</source>
+        <translation>(aktuell)</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/text_history_dialog.py" line="152"/>
+        <source>Previous revision</source>
+        <translation>Vorherige Revision</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/text_history_dialog.py" line="152"/>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/text_history_dialog.py" line="157"/>
+        <source>Selected revision</source>
+        <translation>Ausgewählte Revision</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/text_history_dialog.py" line="157"/>
+        <source>Current text</source>
+        <translation>Aktueller Text</translation>
+    </message>
+</context>
+<context>
+    <name>TileContainer</name>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tile_container/tile_container.py" line="80"/>
+        <source>No visible panels.</source>
+        <translation>Keine sichtbaren Panels.</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tile_container/tile_container.py" line="582"/>
+        <source>Split left</source>
+        <translation>Links teilen</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tile_container/tile_container.py" line="583"/>
+        <source>Split right</source>
+        <translation>Rechts teilen</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tile_container/tile_container.py" line="584"/>
+        <source>Split above</source>
+        <translation>Oben teilen</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tile_container/tile_container.py" line="585"/>
+        <source>Split below</source>
+        <translation>Unten teilen</translation>
+    </message>
+    <message>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tile_container/tile_container.py" line="586"/>
+        <source>Insert tab</source>
+        <translation>Tab einfügen</translation>
+    </message>
+</context>
+<context>
     <name>TreeMenu</name>
     <message>
         <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_menu.py" line="36"/>
@@ -557,27 +793,27 @@
 <context>
     <name>TreeWidgetEditor</name>
     <message>
-        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="255"/>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="256"/>
         <source>Add new item...</source>
         <translation>Neues Element hinzufügen...</translation>
     </message>
     <message>
-        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="261"/>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="262"/>
         <source>Remove selected item(s)...</source>
         <translation>Ausgewählte(s) Element(e) entfernen...</translation>
     </message>
     <message>
-        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="261"/>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="262"/>
         <source>Del</source>
         <translation>Entf</translation>
     </message>
     <message>
-        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="270"/>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="271"/>
         <source>Edit selected item...</source>
         <translation>Ausgewähltes Element bearbeiten...</translation>
     </message>
     <message>
-        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="270"/>
+        <location filename="core-lib/src/cutleast_core_lib/ui/widgets/tree_widget_editor.py" line="271"/>
         <source>Double click</source>
         <translation>Doppelklick</translation>
     </message>

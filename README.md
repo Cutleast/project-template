@@ -23,14 +23,14 @@ When using Nuitka as the build backend:
 
 ### These are some placeholders you should replace:
 
-- [ ] [LICENSE:1](./LICENSE) & [src/ui/main_window.py:97](./src/ui/main_window.py#L97) - add your desired license
+- [ ] [LICENSE:1](./LICENSE) & [src/ui/main_window.py:128](./src/ui/main_window.py#L128) - add your desired license
 - [ ] [src/core/config/app_config.py:26-35](./src/core/config/app_config.py#L26-36)
 - [ ] [src/ui/menubar.py:37](./src/ui/menubar.py#L37)
 - [ ] [src/ui/menubar.py:41](./src/ui/menubar.py#L41)
 - [ ] [src/ui/menubar.py:45](./src/ui/menubar.py#L45)
-- [ ] [src/ui/statusbar.py:26](./src/ui/statusbar.py#L26)
-- [ ] [src/app.py:23](./src/app.py#L23)
-- [ ] [Optional] [src/app.py:77-91](./src/app.py#L77-92) - only change if you maintain a `Changelog.md` file and an `update.json` file like the following in your repository:
+- [ ] [src/ui/main_window.py:36](./src/ui/main_window.py#L36)
+- [ ] [src/app.py:26](./src/app.py#L26)
+- [ ] [Optional] [src/app.py:86-100](./src/app.py#L86-100) - only change if you maintain a `Changelog.md` file and an `update.json` file like the following in your repository:
   ```json
   {
       "version": "0.0.1",  // This is the latest version of your project
